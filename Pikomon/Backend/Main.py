@@ -4,15 +4,16 @@ from Pikomon.Backend.Jogador import Jogador
 class Main:
     def __init__(self):
         self.interface = Interface()
-        self.interface.graficos(0)
-
         self.jogador = Jogador(self.interface)
+
+        self.interface.graficos(0)
 
         try:
             import keyboard
             keyboard.wait("esc")
-            keyboard.unhook_all()
         finally:
             keyboard.unhook_all()
 
-main = Main()
+
+if __name__ == "__main__":
+    main = Main()

@@ -3,8 +3,8 @@ import random
 from Pikomon.Backend.Pikomons_base import Pikomons_base
 class Inicializador:
 
-    def __init__(self):
-        self.pikomons_base = Pikomons_base()
+    def __init__(self, pikomons_base):
+        self.pikomons_base = pikomons_base
         self.escolha_global = self.iniciar_jogo()
         
         

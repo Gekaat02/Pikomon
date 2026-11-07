@@ -1,3 +1,4 @@
+
 class Gerar_Elemento:
     def  gerar_elemento(self,elemento=0,emoji=False):
         elemento_selecionado = ""
