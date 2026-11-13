@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+
+    <main class="painel">
+        <header>
+            <div class="logo">
+                <img src=".\imagens\icone.png" alt="Logo Pikomon">
+                <h2>Pikomon</h2>
+            </div>
+            <button>Iniciar O Jogo</button>
+            <nav>
+                <a href="#jogo" onclick="trocarTela(event, 'jogo')">O jogo</a>
+                <a href="#loja" onclick="trocarTela(event, 'loja')">Loja</a>
+                <a href="#equipe" onclick="trocarTela(event, 'equipe')">Equipe</a>
+                <a href="#como-jogar" onclick="trocarTela(event, 'como-jogar')">Como jogar</a>
+            </nav>
+
+        </header>
+
+
+<section id="jogo" class="pagina">
+            <div class="hero-container">
+                <div class="titulo-hero">
+
+                    <h3>● 01 / PIKOMON / TERMINAL</h3>
+                </div>
+                <div class="titulo-hero2">
+                    <h3>Escolha seu inicial.
+                        Forme sua equipe.
+                        Jogue no terminal.</h3>
+                </div>
+
+                <div class="hero-text">
+                    <h3>
+                        PIKOMON / TERMINAL
+                        ────────────────────────────
+
+                        [ INICIAR ]
+
+                        ↓
+
+                        3 opções comuns → 1 inicial
+
+                        ↓
+
+                        Selecione 4 pikomons
+
+                        ↓
+
+                        Batalha 2v2
+
+                        ↓
+
+                        Loja: itens + pikomons
+
+                        ↓
+
+                        Equipe → Batalha → Loja
+
+                        Repita até perder.
+
+                        EXEMPLO ILUSTRATIVO
+                    </h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+        <section id="loja" class="pagina">
+            <div class="titulo-hero">
+                <h3>● 02 / A LOJA ENTRE BATALHAS</h3>
+            </div>
+            <h1>LOJA</h1>
+        </section>
+
+        <section id="equipe" class="pagina">
+            <div class="titulo-hero">
+                <h3>● 03 / A LOJA ENTRE BATALHAS</h3>
+            </div>
+            <h1>LOJA</h1>
+
+            <div class="loja-container">
+                <h2>Bem-vindo à loja!</h2>
+                <p>Escolha seus itens e Pikomons.</p>
+            </div>
+        </section>
+
+
+
+
+
+
+        
+
+    </main>
+<script>
+    function trocarTela(event, id) {
+        event.preventDefault();
+
+        document.querySelectorAll('.pagina').forEach(pagina => {
+            pagina.style.display = 'none';
+        });
+
+        document.getElementById(id).style.display = 'block';
+    }
+
+    document.getElementById('jogo').style.display = 'block';
+</script>
+</body>
