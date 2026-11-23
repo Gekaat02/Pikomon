@@ -149,7 +149,17 @@ class Interface:
             self.ui_id_max_y = 2
             self.ui_id_max_x_por_categoria = [3,9,0]
             self.botao_x = 1
-            print(f"x = {self.id_x_select} y ={self.id_y_select}\n{self.pikomon_inv_battle.Inventario}")
+            self.botao_z = [
+                [4, 4, 4, 4],
+                [5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+                [1]
+            ]
+            self.botao_z_gatilho = [
+                [-1, -1, -1, -1],
+                [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+                [-1]
+            ]
+            print(f"{self.pikomon_inv_battle.Equipe}")
             print("╔══════════════════════════════════════════════╗")
             print("║                    MOCHILA                   ║")
             print("╠══════════════════════════════════════════════╣")
@@ -178,4 +188,98 @@ class Interface:
             print(f"║  [{self.interface(0,2):>2}] Voltar                                ║")
             print("╚══════════════════════════════════════════════╝")
 
+        elif tela == 4:
+
+            pokemons = list(
+                self.pikomon_inv_battle.Inventario["pokemons"].items()
+            )
+
+            self.ui_id_max_x = max(0, len(pokemons) - 1)
+            self.ui_id_max_y = 0
+            self.ui_id_max_x_por_categoria = [-1]
+            self.botao_x = 3
+
+            self.botao_z = [
+                [1 for _ in pokemons]
+            ]
+
+            self.botao_z_gatilho = [
+                [
+                    lambda p=pokemon: setattr(
+                        self, "pokemon_selecionado", p
+                    )
+                    for pokemon_id, pokemon in pokemons
+                ]
+            ]
+
+            print("╔══════════════════════════════════════════════╗")
+            print("║              ESCOLHER POKÉMON                ║")
+            print("╠══════════════════════════════════════════════╣")
+            print("║                                              ║")
+
+            for i, (pokemon_id, pokemon) in enumerate(pokemons):
+
+                elemento = self.gerar_Elemento.gerar_elemento(
+                    pokemon["elemento"], True
+                )
+
+                print(
+                    f"║  [{self.interface(i,0):>2}] "
+                    f"{elemento} {pokemon['nome']:<36}║"
+                )
+
+            print("║                                              ║")
+            print("╠══════════════════════════════════════════════╣")
+            print("║  Z - Selecionar Pokémon                      ║")
+            print("║  X - Voltar                                  ║")
+            print("╚══════════════════════════════════════════════╝")
+
+        elif tela == 5:
+
+            itens = list(
+                self.pikomon_inv_battle.Inventario["itens"].items()
+            )
+
+            self.ui_id_max_x = max(0, len(itens) - 1)
+            self.ui_id_max_y = 0
+            self.ui_id_max_x_por_categoria = [-1]
+            self.botao_x = 3
+
+            self.botao_z = [
+                [1 for _ in itens]
+            ]
+
+            self.botao_z_gatilho = [
+                [
+                    lambda it=item: setattr(
+                        self, "item_selecionado", it
+                    )
+                    for item_id, item in itens
+                ]
+            ]
+
+            print("╔══════════════════════════════════════════════╗")
+            print("║             ITENS DE BATALHA                 ║")
+            print("╠══════════════════════════════════════════════╣")
+
+            quantidade = sum(
+                item is not None
+                for item in self.pikomon_inv_battle.Itens_batalha.values()
+            )
+
+            print(f"║  Espaços ocupados: {quantidade}/10              ║")
+            print("║                                              ║")
+
+            for i, (item_id, item) in enumerate(itens):
+
+                print(
+                    f"║  [{self.interface(i,0):>2}] "
+                    f"{item['nome']:<38}║"
+                )
+
+            print("║                                              ║")
+            print("╠══════════════════════════════════════════════╣")
+            print("║  Z - Selecionar item                         ║")
+            print("║  X - Voltar                                  ║")
+            print("╚══════════════════════════════════════════════╝")
         return(tela)

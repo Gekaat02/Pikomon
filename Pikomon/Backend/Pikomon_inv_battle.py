@@ -15,12 +15,24 @@ class Pikomon_inv_battle:
             "itens": {}
         }
 
-        # POKEMON EM BATALHA
         self.Equipe = {
-            "pokemon1": None,
-            "pokemon2": None,
-            "pokemon3": None,
-            "pokemon4": None
+            "pikomon1": None,
+            "pikomon2": None,
+            "pikomon3": None,
+            "pikomon4": None
+        }
+
+        self.Itens_batalha = {
+            "item1": None,
+            "item2": None,
+            "item3": None,
+            "item4": None,
+            "item5": None,
+            "item6": None,
+            "item7": None,
+            "item8": None,
+            "item9": None,
+            "item10": None
         }
         self.Batalha_status = {
             "pokemon1_aliado": {
@@ -118,6 +130,17 @@ class Pikomon_inv_battle:
                 self.Inventario["pokemons"][pokemon_id] = pokemon
                 self.adicionar_pokemon_batalha(nome_procurado)
                 break
+
+def adicionar_pokemon_equipe(self, nome_procurado):
+    for pokemon_id, pokemon in self.Inventario["pokemons"].items():
+        if pokemon["nome"] == nome_procurado:
+            for chave, valor in self.Equipe.items():
+                if valor is None:
+                    self.Equipe[chave] = pokemon
+                    return True
+            return False
+    return False
+
 
     def adicionar_itens_inv(self,nome_procurado):
         for pokemon_id, pokemon in self.pikomons_base.Pokemons.items():
