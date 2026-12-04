@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+
+    <main class="painel">
+        <header>
+            <div class="logo">
+                <img src=".\imagens\icone.png" alt="Logo Pikomon">
+                <h2>Pikomon</h2>
+            </div>
+            <a class="download-button" href="Pikomon-Completo.zip" download="Pikomon-Completo.zip" aria-label="Baixar o jogo completo em ZIP">Download do Jogo</a>
+            <nav>
+                <a href="#jogo" onclick="trocarTela(event, 'jogo')">O jogo</a>
+                <a href="#loja" onclick="trocarTela(event, 'loja')">Loja</a>
+                <a href="#equipe" onclick="trocarTela(event, 'equipe')">Equipe</a>
+                <a href="#como-jogar" onclick="trocarTela(event, 'como-jogar')">Como jogar</a>
+            </nav>
+
+        </header>
+
+
+
+        <section id="jogo" class="pagina">
+
+            <div class="jogo-layout">
+
+                <div class="jogo-intro">
+
+                    <h3>● 01 / PIKOMON / ROGUELIKE</h3>
+
+                    <h1>
+                        Escolha seu<br>
+                        inicial.<br>
+                        Forme sua<br>
+                        equipe.<br>
+                        Jogue no<br>
+                        terminal.
+                    </h1>
+
+                    <p>
+                        Você joga no terminal. Escolhe um pikomon inicial,
+                        monta uma equipe de 4, enfrenta combates 2v2 e visita
+                        a loja entre batalhas.
+                    </p>
+
+                    <div class="jogo-botoes">
+                        <a href="#equipe" onclick="trocarTela(event, 'equipe')">
+                            Iniciar jogo <span>↗</span>
+                        </a>
+
+                        <a href="#como-jogar" onclick="trocarTela(event, 'como-jogar')">
+                            Como jogar <span>▷</span>
+                        </a>
+                    </div>
+
+                    <small>JOGO VIA TERMINAL • GRID VERDE • EXEMPLO ILUSTRATIVO</small>
+
+                </div>
+
+                <div class="jogo-terminal">
+
+                    <div class="terminal-titulo">
+                        PIKOMON / TERMINAL
+                    </div>
+
+                    <div class="terminal-conteudo">
+
+                        <p>{ INICIAR }</p>
+                        <span>↓</span>
+
+                        <p>3 opções comuns → 1 inicial</p>
+                        <span>↓</span>
+
+                        <p>Selecione 4 pikomons</p>
+                        <span>↓</span>
+
+                        <p>Batalha 2v2</p>
+                        <span>↓</span>
+
+                        <p>Loja: itens + pikomons</p>
+                        <span>↓</span>
+
+                        <p>Equipe → Batalha → Loja</p>
+                        <br>
+
+                        <p>Repita até perder.</p>
+                        <br>
+
+                        <p>EXEMPLO ILUSTRATIVO</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+        </section>
+
+
+
+        <section id="loja" class="pagina">
+
+            <div class="loja-layout">
+
+                <div class="loja-intro">
+                    <h3>● 02 / A LOJA ENTRE BATALHAS</h3>
+
+                    <h1>
+                        A loja entre<br>
+                        batalhas.
+                    </h1>
+
+                    <p>
+                        Entre cada combate, você visita a loja para comprar
+                        itens e novos pikomons para a próxima equipe.
+                    </p>
+                </div>
+
+                <div class="loja-cards">
+
+
+                    <div class="loja-card">
+
+                        <span class="card-categoria">ITEM / CURA</span>
+
+                        <div class="card-terminal">
+                            <p>&gt; LOJA / ITENS</p>
+                            <p>Comprar para a próxima batalha</p>
+                        </div>
+
+                        <h2>Itens para comprar</h2>
+
+                        <p>
+                            Compre itens para as próximas batalhas.
+                        </p>
+
+                    </div>
+
+                    <div class="loja-card">
+
+                        <span class="card-categoria">PIKOMON / NOVO</span>
+
+                        <div class="card-terminal">
+                            <p>&gt; LOJA / PIKOMONS</p>
+                            <p>Ampliar sua seleção de equipe</p>
+                        </div>
+
+                        <h2>Novos pikomons</h2>
+
+                        <p>
+                            Adiciona um novo pikomon à sua seleção para a
+                            próxima batalha.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="equipe" class="pagina">
+
+            <div class="equipe-container">
+
+                <div class="equipe-topo">
+
+                    <div class="equipe-intro">
+                        <h3>■ 03 / SELECIONE SUA EQUIPE</h3>
+
+                        <h1>
+                            Selecione 4 pikomons.<br>
+                            Entre com 2 em campo.<br>
+                            Prepare sua equipe.
+                        </h1>
+                    </div>
+
+                    <p class="equipe-descricao">
+                        O jogo sorteia 3 pikomons de raridade comum.
+                        Escolha um deles como inicial. As opções abaixo
+                        são ilustrativas.
+                    </p>
+
+                </div>
+
+                <div class="equipe-cards">
+
+                    <!-- CARD 01 -->
+                    <div class="equipe-card">
+
+                        <div class="equipe-card-top verde">
+                            <span class="equipe-categoria">PIKOMON / 001</span>
+                            <span class="equipe-mais">+</span>
+
+                            <div class="equipe-terminal">
+                                <p>&gt; OPÇÃO 01</p>
+                                <br>
+                                <p>[ PIKOMON ]</p>
+                                <br>
+                                <p>RARIDADE</p>
+                                <p>COMUM</p>
+                                <br>
+                                <p>Sorteio inicial</p>
+                            </div>
+                        </div>
+
+                        <div class="equipe-card-info">
+                            <div class="equipe-card-titulo">
+                                <h2>Pikomon</h2>
+                                <small>COMUM</small>
+                            </div>
+
+                            <p>Opção aleatória 01</p>
+
+                            <span>
+                                Uma das três opções comuns sorteadas para escolher
+                                seu inicial.
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 02 -->
+                    <div class="equipe-card">
+
+                        <div class="equipe-card-top laranja">
+                            <span class="equipe-categoria">PIKOMON / 004</span>
+                            <span class="equipe-mais">+</span>
+
+                            <div class="equipe-terminal">
+                                <p>&gt; OPÇÃO 02</p>
+                                <br>
+                                <p>[ PIKOMON ]</p>
+                                <br>
+                                <p>RARIDADE</p>
+                                <p>COMUM</p>
+                                <br>
+                                <p>Sorteio inicial</p>
+                            </div>
+                        </div>
+
+                        <div class="equipe-card-info">
+                            <div class="equipe-card-titulo">
+                                <h2>Pikomon</h2>
+                                <small>COMUM</small>
+                            </div>
+
+                            <p>Opção aleatória 02</p>
+
+                            <span>
+                                As opções iniciais são sorteadas a cada nova partida.
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 03 -->
+                    <div class="equipe-card">
+
+                        <div class="equipe-card-top azul">
+                            <span class="equipe-categoria">PIKOMON / 007</span>
+                            <span class="equipe-mais">+</span>
+
+                            <div class="equipe-terminal terminal-selecionado">
+                                <p>&gt; OPÇÃO 03</p>
+                                <br>
+                                <p>[ PIKOMON ]</p>
+                                <br>
+                                <p>RARIDADE</p>
+                                <p>COMUM</p>
+                                <br>
+                                <p>Sorteio inicial</p>
+                            </div>
+                        </div>
+
+                        <div class="equipe-card-info">
+                            <div class="equipe-card-titulo">
+                                <h2>Pikomon</h2>
+                                <small>COMUM</small>
+                            </div>
+
+                            <p>Opção aleatória 03</p>
+
+                            <span>
+                                Escolha apenas um dos três pikomons apresentados.
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="equipe-rodape">
+
+                    <p>
+                        Você seleciona 4 pikomons, mas entra em campo com 2 de cada vez.
+                    </p>
+
+                    <strong>4 PIKOMONS • 2 EM CAMPO</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="como-jogar" class="pagina ciclo-pagina">
+            <div class="ciclo-container">
+                <div class="ciclo-topo">
+                    <div class="ciclo-titulo">
+                        <p class="ciclo-kicker"><span aria-hidden="true"></span>04 / O CICLO DO JOGO</p>
+                        <h1>Inicie.<br>Batalhe.<br>Compre.<br>Recomece.</h1>
+                    </div>
+                    <p class="ciclo-intro">
+                        O jogo segue um ciclo simples: iniciar, escolher inicial,
+                        selecionar equipe, batalhar, visitar a loja e repetir até perder.
+                    </p>
+                </div>
+
+                <div class="ciclo-etapas">
+                    <article class="ciclo-etapa">
+                        <div class="ciclo-etapa-topo">
+                            <span class="ciclo-icone" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M6 21V4m0 1c4-3 7 3 12 0v10c-5 3-8-3-12 0"/></svg>
+                            </span>
+                            <span class="ciclo-numero">01 →</span>
+                        </div>
+                        <p class="ciclo-categoria">INÍCIO</p>
+                        <h2>Escolha seu inicial</h2>
+                        <p class="ciclo-descricao">Escolha 1 entre 3 opções aleatórias de raridade comum.</p>
+                    </article>
+
+                    <article class="ciclo-etapa">
+                        <div class="ciclo-etapa-topo">
+                            <span class="ciclo-icone" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><circle cx="7" cy="6" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="12" cy="15" r="2"/><path d="M7 8v3l5 2m5-5v3l-5 2m0 4v3"/></svg>
+                            </span>
+                            <span class="ciclo-numero">02 →</span>
+                        </div>
+                        <p class="ciclo-categoria">EQUIPE</p>
+                        <h2>Selecione sua equipe</h2>
+                        <p class="ciclo-descricao">Você monta uma equipe de 4 pikomons para a próxima batalha.</p>
+                    </article>
+
+                    <article class="ciclo-etapa">
+                        <div class="ciclo-etapa-topo">
+                            <span class="ciclo-icone" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="m5 4 14 16M7 3l4 4-3 3-4-4zm10 11 4 4-3 3-4-4zm-5-2 7-7m-2-2 3 3m-9 10-3 3m-2-2 3 3"/></svg>
+                            </span>
+                            <span class="ciclo-numero">03 →</span>
+                        </div>
+                        <p class="ciclo-categoria">BATALHA</p>
+                        <h2>Enfrente o combate</h2>
+                        <p class="ciclo-descricao">Você enfrenta combates 2v2 com 2 pikomons em campo.</p>
+                    </article>
+
+                    <article class="ciclo-etapa">
+                        <div class="ciclo-etapa-topo">
+                            <span class="ciclo-icone" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 1-2.34-5.66L20 7"/><path d="M20 3v4h-4"/></svg>
+                            </span>
+                            <span class="ciclo-numero">04 →</span>
+                        </div>
+                        <p class="ciclo-categoria">LOJA</p>
+                        <h2>Visite a loja</h2>
+                        <p class="ciclo-descricao">Compre itens e novos pikomons para a próxima rodada.</p>
+                    </article>
+                </div>
+
+                <footer class="ciclo-rodape">
+                    <p>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.8-2L20 12M4 12l2.7 5a7 7 0 0 0 11.8-2"/></svg>
+                        <span>Após a loja: selecione sua equipe de 4 e volte à batalha.</span>
+                    </p>
+                    <p>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3.5-.8 6.5-.2 9 1.7v12c-2.5-1.9-5.5-2.5-9-1.7zM21 5.5c-3.5-.8-6.5-.2-9 1.7v12c2.5-1.9 5.5-2.5 9-1.7z"/></svg>
+                        <span>Repita o ciclo até perder. Sem exploração livre.</span>
+                    </p>
+                </footer>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+    </main>
+    <script>
+        function trocarTela(event, id) {
+            event.preventDefault();
+
+            document.querySelectorAll('.pagina').forEach(pagina => {
+                pagina.style.display = 'none';
+            });
+
+            document.getElementById(id).style.display = 'block';
+        }
+
+        document.getElementById('jogo').style.display = 'block';
+    </script>
+</body>
